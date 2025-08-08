@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Supermarket Billing System</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Cart View -->
+  <div id="cart-view">
+    <input type="text" id="product-code" placeholder="Scan or enter product code">
+    <div id="product-code-feedback" class="feedback"></div>
+    <button id="add-to-cart">Add to Cart</button>
+    
+    <div id="cart-items"></div>
+    <div id="empty-cart-message">Cart is empty</div>
+
+    <div id="cart-summary">
+      <p>Subtotal: <span id="cart-subtotal">$0.00</span></p>
+      <p>Discount: <span id="cart-discount">$0.00</span></p>
+      <p>Tax: <span id="cart-tax">$0.00</span></p>
+      <p>Total: <span id="cart-total">$0.00</span></p>
+    </div>
+    <button id="finalize-sale" disabled>Finalize Sale</button>
+  </div>
+
+  <!-- Receipt View -->
+  <div id="receipt-view" style="display: none;">
+    <div id="receipt-container">
+      <p>Date: <span id="receipt-date"></span></p>
+      <p>Transaction ID: <span id="receipt-transaction-id"></span></p>
+      <div id="receipt-items"></div>
+      <div>
+        <p>Subtotal: <span id="receipt-subtotal">$0.00</span></p>
+        <p>Discount: <span id="receipt-discount">$0.00</span></p>
+        <p>Tax: <span id="receipt-tax">$0.00</span></p>
+        <p>Total: <span id="receipt-total">$0.00</span></p>
+      </div>
+    </div>
+    <button id="print-receipt">Print Receipt</button>
+    <button id="start-over">Start Over</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
